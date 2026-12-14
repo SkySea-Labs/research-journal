@@ -4,7 +4,7 @@
 
 Prepared for someone who has trained models with PyTorch and can spend **1–2 hours most days**. The starting assumption is a normal laptop, no dedicated GPU, and no paid tools. Hardware and budget can change later when a specific experiment justifies them.
 
-SkySea is the public brand. The GitHub account rename to [`SkySea-Labs`](https://github.com/SkySea-Labs), display name **SkySea**, and **Dark default** viewing theme have been verified. Use `SkySea-Labs` in repository links and as the name of the profile repository. Project repositories are being prepared for publication; an account update does not establish that a project has been published.
+SkySea is the public brand. The GitHub account is [`SkySea-Labs`](https://github.com/SkySea-Labs), with display name **SkySea** and the **Dark default** viewing theme selected. The profile and three project repositories are public; the projects are pinned, and the [Decision Lab demo](https://skysea-labs.github.io/decision-lab/) is live. The profile includes the SkySea banner and avatar. These publication steps are complete; the learning and research tasks below remain a plan for your own work.
 
 ## 1. The direction
 
@@ -40,15 +40,15 @@ Suggested public description:
 
 For the public visual identity, use dark navy, sea-cyan and electric-blue accents, restrained sky or ocean linework, and a simple SkySea wordmark. Keep the profile artwork readable in both GitHub themes and carry the dark palette into the product. The research results should stay easy to read: legible labels, clear contrast, and a small number of meaningful charts.
 
-Start with three repositories:
+Your three published project repositories have complementary roles:
 
 | Repository | Role | What makes it credible |
 |---|---|---|
-| `decision-lab` | A usable evaluation product | A working demo, input format, examples, limitations, and evidence of user feedback |
-| `uncertainty-lab` | Research code and results | Questions, baselines, reproducible commands, held-out measurements, and a clear report |
-| `research-journal` | Learning and collaboration record | Dated decisions, paper notes, failed predictions, and specific next questions |
+| [decision-lab](https://github.com/SkySea-Labs/decision-lab) | A usable evaluation product | A working demo, input format, examples, limitations, and evidence of user feedback |
+| [uncertainty-lab](https://github.com/SkySea-Labs/uncertainty-lab) | Research code and results | Questions, baselines, reproducible commands, held-out measurements, and a clear report |
+| [research-journal](https://github.com/SkySea-Labs/research-journal) | Learning and collaboration record | Dated decisions, paper notes, failed predictions, and specific next questions |
 
-Pin working repositories as they become ready. Keep planned work visibly marked as planned. Avoid claiming a benchmark, model, or startup is established before it exists. Your first strong portfolio sentence might be: “I reproduced a calibration effect, measured how it broke under shift, and built a tool that made the tradeoff inspectable.” Later replace that sentence with the actual measured result and a link.
+The three repositories are pinned. Keep planned work visibly marked as planned. Avoid claiming a benchmark, model, or startup is established before it exists. After completing your own reproduction and extensions, a strong portfolio sentence might be: “I reproduced a calibration effect, measured how it broke under shift, and built a tool that made the tradeoff inspectable.” Support that sentence with the actual measured result and a link.
 
 ## 4. A cycle that connects research to products
 
