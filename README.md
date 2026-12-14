@@ -6,6 +6,8 @@ This journal connects the experiments in Uncertainty Lab with the workflow decis
 
 **Identity:** SkySea, using the verified GitHub account [SkySea-Labs](https://github.com/SkySea-Labs).
 
+**Begin with [Start here](START_HERE.md):** try the live demo, reproduce the baseline, and upload your first personal research note.
+
 ## Learning plan
 
 - [Complete SkySea blueprint](roadmap/SKYSEA_BLUEPRINT.md): the 90-day research, product, and community direction, including ten project hypotheses.
